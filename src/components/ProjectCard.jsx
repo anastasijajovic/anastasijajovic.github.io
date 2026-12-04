@@ -10,6 +10,7 @@ export default function ProjectCard({ project, index, labels }) {
     <h3>{project.title}</h3>
     <p className="project-text">{project.text}</p>
     <div className="tags">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div>
+    {project.photo && <figure className="project-photo"><img src={project.photo.src} alt={project.photo.alt} loading="lazy" /><figcaption>{project.photo.caption}</figcaption></figure>}
     {project.images && <ProjectGallery images={project.images} label={labels.gallery + ' ' + project.title} />}
   </article>
 }

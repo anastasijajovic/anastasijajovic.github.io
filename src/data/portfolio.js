@@ -3,6 +3,7 @@ import petsOverview from '../assets/adoptpet/pets-overview.png'
 import profileEditor from '../assets/adoptpet/profile-editor.png'
 import userManagement from '../assets/adoptpet/user-management.png'
 import shelterManagement from '../assets/adoptpet/shelter-management.png'
+import yettelGroup from '../assets/yettel/ai-acceleration-generacija.jpg'
 
 // Podaci koji su isti na oba jezika
 export const profile = {
@@ -77,6 +78,7 @@ const sr = {
         period: 'oktobar 2026 — danas',
         text: 'Projektujem i razvijam više AI agenata koje koriste zaposleni iz različitih sektora Yettel-a, svaki namenjen drugačijem tipu zadataka. Samostalno vodim ceo životni ciklus agenta: od projektovanja i razvoja, preko testiranja, do prezentovanja rešenja korisnicima i timovima.',
         tags: ['Claude', 'Copilot Studio', 'Microsoft Copilot', 'AI agenti'],
+        photo: { src: yettelGroup, alt: 'Prva generacija AI Acceleration prakse u Yettel-u', caption: 'Prva generacija AI Acceleration prakse u Yettel-u' },
         featured: true,
       },
       {
@@ -242,6 +244,7 @@ const en = {
         period: 'October 2026 — present',
         text: 'I design and build multiple AI agents used by employees across different Yettel departments, each built for a different kind of task. I independently own the full agent lifecycle: from design and development, through testing, to presenting the solutions to users and teams.',
         tags: ['Claude', 'Copilot Studio', 'Microsoft Copilot', 'AI agents'],
+        photo: { src: yettelGroup, alt: 'The first generation of the AI Acceleration internship at Yettel', caption: 'The first generation of the AI Acceleration internship at Yettel' },
         featured: true,
       },
       {
