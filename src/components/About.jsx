@@ -1,2 +1,19 @@
-import SectionTitle from './SectionTitle'; import Stat from './Stat';
-export default function About(){return <section id="about" className="section about"><SectionTitle eyebrow="01 / O meni" title="Radoznalost je početak svakog dobrog rešenja."/><div className="about-grid"><div><p className="large-copy">Analitična sam i motivisana osoba, sa jasnim ciljem da izgradim karijeru u IT sektoru. Trenutno sam AI Specialist Intern u Yettel-u i deo prve generacije AI Acceleration prakse, gde u sektoru AI Adoption &amp; Enablement razvijam AI agente koje koriste zaposleni širom kompanije.</p><p>Imam razvijenu logiku i organizovan pristup radu, zbog čega nove tehnologije usvajam brzo i sa lakoćom. Verujem u vrednost timskog rada i otvorene komunikacije kao osnove kvalitetnog softvera. Okrenuta sam saradnji i doprinosu projektima koji korisnicima donose stvarnu vrednost.</p></div><div className="stats"><Stat number="3." label="godina studija"/><Stat number="8+" label="tehnologija"/><Stat number="∞" label="želja za učenjem"/></div></div></section>}
+import { useLang } from '../i18n'
+import SectionTitle from './SectionTitle'
+
+export default function About() {
+  const { t } = useLang(); const a = t.about
+  return <section id="about" className="section">
+    <SectionTitle eyebrow={a.eyebrow} title={a.title} />
+    <div className="about-grid">
+      <div className="about-text reveal">
+        <p className="large-copy">{a.lead}</p>
+        <p className="highlight">{a.current}</p>
+        <p>{a.body}</p>
+      </div>
+      <div className="stats">
+        {a.stats.map(s => <div className="stat card reveal" key={s.label}><strong className="gradient-text">{s.number}</strong><span>{s.label}</span></div>)}
+      </div>
+    </div>
+  </section>
+}
