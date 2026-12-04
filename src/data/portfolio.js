@@ -14,7 +14,8 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/anastasija-jovi%C4%87-878035208/',
   cv: 'https://canva.link/80z5y1ifbf5gv48',
   avatar: profilePhoto,
-  intro: 'Studentkinja softverskog inženjerstva koja pretvara ideje u jasna, korisna i lepo oblikovana digitalna iskustva.',
+  intro: 'Studentkinja softverskog inženjerstva koja pretvara ideje u jasna, korisna i lepo oblikovana digitalna iskustva. Trenutno AI Specialist Intern u Yettel-u, gde projektujem i razvijam AI agente.',
+  currentRole: 'AI Specialist Intern @ Yettel',
 }
 
 export const skills = [
@@ -30,10 +31,22 @@ export const skills = [
   'Relacione baze podataka',
   'REST API',
   'Machine Learning',
+  'AI agenti',
+  'Claude',
+  'Microsoft Copilot Studio',
+  'Microsoft Copilot',
+  'Generativna AI (LLM)',
   'Git',
   'MS Office paket',
 ]
 export const projects = [
+  {
+    title: 'AI agenti u Yettel-u',
+    type: 'AI Specialist Intern · AI Adoption & Enablement',
+    period: 'oktobar 2026 — danas',
+    text: 'Projektujem i razvijam više AI agenata koje koriste zaposleni iz različitih sektora Yettel-a, svaki namenjen drugačijem tipu zadataka. Samostalno vodim ceo životni ciklus agenta: od projektovanja i razvoja, preko testiranja, do prezentovanja rešenja korisnicima i timovima.',
+    tags: ['Claude', 'Copilot Studio', 'Microsoft Copilot', 'AI agenti'],
+  },
   {
     title: 'AdoptPet',
     type: 'Full-stack web aplikacija',
@@ -83,6 +96,18 @@ export const projects = [
 ]
 
 export const timeline = [
+  {
+    year: 'oktobar 2026 — danas',
+    title: 'Yettel — AI Specialist Intern',
+    text: 'Deo prve generacije AI Acceleration prakse (16 praktikanata), u sektoru AI Adoption & Enablement. Samostalno projektujem, razvijam, testiram i predstavljam AI agente koje koriste zaposleni iz različitih sektora, uz podršku mentora koji mi je ujedno i menadžer. Praksa je uključila i edukaciju iz onboardinga, bezbednosti, procesa i upravljanja projektima.',
+  },
+  {
+    year: 'novembar 2026',
+    title: 'AI Safety & Data Security For All Employees in 2026',
+    text: 'Udemy sertifikat iz bezbednog korišćenja veštačke inteligencije i najboljih praksi zaštite podataka i privatnosti.',
+    link: 'https://www.udemy.com/certificate/UC-9e150113-7374-4e2f-91d9-cb48f04ad6a3/',
+    linkLabel: 'Pogledaj sertifikat',
+  },
   {
     year: '2024 — danas',
     title: 'Student Mentor Program',
