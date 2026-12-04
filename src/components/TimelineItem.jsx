@@ -1,1 +1,1 @@
-export default function TimelineItem({item}){return <div className="timeline-item"><p>{item.year}</p><div><h3>{item.title}</h3><p>{item.text}</p></div></div>}
+export default function TimelineItem({item}){return <div className="timeline-item"><p>{item.year}</p><div><h3>{item.title}</h3><p>{item.text}</p>{item.link&&<a className="timeline-link" href={item.link} target="_blank" rel="noreferrer">{item.linkLabel||'Više'} ↗</a>}</div></div>}
